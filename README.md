@@ -1,16 +1,50 @@
-## Hi there 👋
+# Hi, I'm Bernard Diniz Bracco 👋
 
-<!--
-**bracco42/bracco42** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Senior Java Developer | Backend Engineer | Financial Systems
 
-Here are some ideas to get you started:
+Backend developer with 7+ years of experience building, maintaining and improving financial systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My experience combines software development, complex business rules, database performance optimization, system integrations and production troubleshooting.
+
+### Core Technologies
+
+- **Backend:** Java, Spring Boot, Spring Data JPA, Hibernate, REST APIs
+- **Databases:** SQL Server, PostgreSQL, T-SQL
+- **Architecture:** Modular Monoliths, Event-Driven Architecture, SOLID, Transaction Management
+- **Messaging:** Apache Kafka, Transactional Outbox, Inbox Pattern
+- **Testing:** JUnit, Testcontainers, Integration Testing
+- **Infrastructure:** Docker, GitHub Actions, Render, Cloudflare
+- **Security:** Spring Security, OAuth 2.0, OpenID Connect
+
+### Featured Projects
+
+**[LedgerFlow](https://github.com/bracco42/ledgerflow)**
+
+Financial transaction and investment management platform built with Java, Spring Boot, PostgreSQL, Kafka and React.
+
+Focus areas:
+- Transactional integrity and idempotency
+- Event-driven processing
+- Kafka, Outbox and Inbox patterns
+- Authentication and authorization
+- Automated integration testing
+
+**[Live Demo](https://ledgerflow.bracco42.workers.dev/)**
+
+### Professional Background
+
+- 7+ years working with financial systems and investment management platforms.
+- Java and SQL development.
+- Database performance optimization.
+- Production support, root cause analysis and integrations.
+- Requirements analysis and collaboration with business stakeholders.
+
+### Education
+
+- MBA in Artificial Intelligence Applied to Business — FAAP (in progress)
+- Postgraduate Degree in Full Stack Development — PUCRS
+- Bachelor's Degree in Economics — Insper
+
+### Connect with me
+
+[LinkedIn](https://linkedin.com/in/bernard-diniz-bracco/) · [GitHub](https://github.com/bracco42)
