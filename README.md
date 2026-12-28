@@ -15,6 +15,7 @@ My experience combines software development, complex business rules, database pe
 - **Testing:** JUnit, Testcontainers, Integration Testing
 - **Infrastructure:** Docker, GitHub Actions, Render, Cloudflare
 - **Security:** Spring Security, OAuth 2.0, OpenID Connect
+- **Observability:** Grafana, Prometheus, Jaeger
 
 ### Featured Projects
 
