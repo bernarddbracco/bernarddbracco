@@ -13,7 +13,7 @@ My experience combines software development, complex business rules, database pe
 - **Architecture:** Modular Monoliths, Event-Driven Architecture, SOLID, Transaction Management
 - **Messaging:** Apache Kafka, Transactional Outbox, Inbox Pattern
 - **Testing:** JUnit, Testcontainers, Integration Testing
-- **Infrastructure:** Docker, GitHub Actions, Render, Cloudflare
+- **Infrastructure:** Docker, GitHub Actions, Render, Cloudflare, Google Cloud Platform (GCP)
 - **Security:** Spring Security, OAuth 2.0, OpenID Connect
 - **Observability:** Grafana, Prometheus, Jaeger
 
