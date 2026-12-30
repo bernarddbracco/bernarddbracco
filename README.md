@@ -1,51 +1,54 @@
-# Hi, I'm Bernard Diniz Bracco 👋
+# Bernard Diniz Bracco
 
-### Senior Software Engineer – Backend & Full Stack Development | Financial Market Services | MBA in Artificial Intelligence (in progress)
+**Senior Backend Software Engineer | Java | Financial Systems | Distributed Architecture**
 
-Backend developer with 7+ years of experience building, maintaining and improving financial systems.
+Backend engineer with 7+ years of experience developing, analyzing, and supporting financial systems, including investment-management platforms. Background combines Java development, SQL and database performance, production troubleshooting, financial business rules, integrations, and cross-functional delivery.
 
-My experience combines software development, complex business rules, database performance optimization, system integrations and production troubleshooting.
+Currently building LedgerFlow, an open-source financial platform that demonstrates backend engineering, distributed systems, financial-domain modeling, and applied AI.
 
-### Core Technologies
+## Technical Focus
 
-- **Backend:** Java, Spring Boot, Spring Data JPA, Hibernate, REST APIs
-- **Databases:** SQL Server, PostgreSQL, T-SQL
-- **Architecture:** Modular Monoliths, Event-Driven Architecture, SOLID, Transaction Management
-- **Messaging:** Apache Kafka, Transactional Outbox, Inbox Pattern
-- **Testing:** JUnit, Testcontainers, Integration Testing
-- **Infrastructure:** Docker, GitHub Actions, Render, Cloudflare, Google Cloud Platform (GCP)
-- **Security:** Spring Security, OAuth 2.0, OpenID Connect
-- **Observability:** Grafana, Prometheus, Jaeger
+- **Backend:** Java 25, Spring Boot 4, Spring Security, Spring Data JPA, Hibernate, REST APIs
+- **AI integration:** Spring AI, Google Gemini, ChatClient, tool calling
+- **Databases:** PostgreSQL, SQL Server, T-SQL
+- **Distributed systems:** Microservices, Apache Kafka, event-driven architecture, Transactional Outbox, Inbox, idempotency, retries, dead-letter handling
+- **Reliability:** Transaction management, concurrency control, JUnit, Testcontainers
+- **Cloud and delivery:** Google Cloud Run, Docker, GitHub Actions, CI/CD, Render, Cloudflare
+- **Observability:** OpenTelemetry, Prometheus, Grafana, Jaeger
+- **Security:** Spring Security, OAuth 2.0, OpenID Connect, session-based authentication, CSRF
 
-### Featured Projects
+## Featured Project
 
-**[LedgerFlow](https://github.com/bracco42/ledgerflow)**
+### [LedgerFlow](https://github.com/bracco42/ledgerflow)
 
-Financial transaction and investment management platform built with Java, Spring Boot, PostgreSQL, Kafka and React.
+Open-source financial platform built with Java 25, Spring Boot 4, PostgreSQL, React, TypeScript, and Apache Kafka.
 
-Focus areas:
-- Transactional integrity and idempotency
-- Event-driven processing
-- Kafka, Outbox and Inbox patterns
-- Authentication and authorization
-- Automated integration testing
+**Implemented engineering areas**
+- Independently deployable Core and Market Data services with separate data ownership.
+- Market Data deployed on Google Cloud Run; Kafka event delivery to Core projections verified.
+- Financial assistant integrated with Spring AI and Google Gemini, using ChatClient, tool calling, and user-scoped context.
+- Transactional processing, idempotency, concurrency control, Outbox/Inbox, retries, and dead-letter handling.
+- Automated tests with JUnit and Testcontainers.
+- Distributed observability with OpenTelemetry, Prometheus, Grafana, and Jaeger.
 
-**[Live Demo](https://ledgerflow.bracco42.workers.dev/)**
+[Live Demo](https://ledgerflow.bracco42.workers.dev/) · [Source Code](https://github.com/bracco42/ledgerflow)
 
-### Professional Background
+> LedgerFlow is an educational project and does not process real payments, custody assets, or provide investment advice.
 
-- 7+ years working with financial systems and investment management platforms.
-- Java and SQL development.
-- Database performance optimization.
-- Production support, root cause analysis and integrations.
-- Requirements analysis and collaboration with business stakeholders.
+## Professional Background
 
-### Education
+- 7+ years working with financial systems and investment-management platforms.
+- Java and SQL development, production support, and root-cause analysis.
+- Database and query-performance optimization.
+- Financial integrations, data consistency, and business-rule analysis.
+- Requirements analysis and collaboration with technical and business stakeholders.
 
-- MBA in Artificial Intelligence Applied to Business — FAAP (in progress)
-- Postgraduate Degree in Full Stack Development — PUCRS
-- Bachelor's Degree in Economics — Insper
+## Education
 
-### Connect with me
+- **MBA, Artificial Intelligence Applied to Business** — FAAP (in progress)
+- **Postgraduate Degree, Full Stack Development** — PUCRS
+- **B.A., Economics** — Insper
+
+## Connect
 
 [LinkedIn](https://linkedin.com/in/bernard-diniz-bracco/) · [GitHub](https://github.com/bracco42)
