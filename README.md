@@ -1,6 +1,6 @@
 # Hi, I'm Bernard Diniz Bracco 👋
 
-### Senior Java Developer | Backend Engineer | Financial Systems
+### Senior Software Engineer – Backend & Full Stack Development | Financial Market Services | MBA in Artificial Intelligence (in progress)
 
 Backend developer with 7+ years of experience building, maintaining and improving financial systems.
 
