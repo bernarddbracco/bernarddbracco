@@ -33,7 +33,7 @@ Open-source financial platform built with Java 25, Spring Boot 4, PostgreSQL, Re
 
 [Live Demo](https://ledgerflow.bernarddbracco.workers.dev/) · [Source Code](https://github.com/bernarddbracco/ledgerflow)
 
-> LedgerFlow is an educational project and does not process real payments, custody assets, or provide investment advice.
+> LedgerFlow is an educational project and does not process real payments or custody assets.
 
 ## Professional Background
 
