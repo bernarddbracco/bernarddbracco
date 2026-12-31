@@ -19,7 +19,7 @@ Currently building LedgerFlow, an open-source financial platform that demonstrat
 
 ## Featured Project
 
-### [LedgerFlow](https://github.com/bracco42/ledgerflow)
+### [LedgerFlow](https://github.com/bernarddbracco/ledgerflow)
 
 Open-source financial platform built with Java 25, Spring Boot 4, PostgreSQL, React, TypeScript, and Apache Kafka.
 
@@ -31,7 +31,7 @@ Open-source financial platform built with Java 25, Spring Boot 4, PostgreSQL, Re
 - Automated tests with JUnit and Testcontainers.
 - Distributed observability with OpenTelemetry, Prometheus, Grafana, and Jaeger.
 
-[Live Demo](https://ledgerflow.bracco42.workers.dev/) · [Source Code](https://github.com/bracco42/ledgerflow)
+[Live Demo](https://ledgerflow.bernarddbracco.workers.dev/) · [Source Code](https://github.com/bernarddbracco/ledgerflow)
 
 > LedgerFlow is an educational project and does not process real payments, custody assets, or provide investment advice.
 
@@ -51,4 +51,4 @@ Open-source financial platform built with Java 25, Spring Boot 4, PostgreSQL, Re
 
 ## Connect
 
-[LinkedIn](https://linkedin.com/in/bernard-diniz-bracco/) · [GitHub](https://github.com/bracco42)
+[LinkedIn](https://linkedin.com/in/bernard-diniz-bracco/) · [GitHub](https://github.com/bernarddbracco)
