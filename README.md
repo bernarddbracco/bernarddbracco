@@ -1,8 +1,8 @@
 # Bernard Diniz Bracco
 
-**Senior Backend Software Engineer | Java | Financial Systems | Distributed Architecture**
+**Senior Software Engineer | Java | Financial Systems**
 
-Backend engineer with 7+ years of experience developing, analyzing, and supporting financial systems, including investment-management platforms. Background combines Java development, SQL and database performance, production troubleshooting, financial business rules, integrations, and cross-functional delivery.
+Backend & Full Stack Engineer with 7+ years of experience developing, analyzing, and supporting financial systems, including investment-management platforms. Background combines Java development, SQL and database performance, production troubleshooting, financial business rules, integrations, and cross-functional delivery.
 
 Currently building LedgerFlow, an open-source financial platform that demonstrates backend engineering, distributed systems, financial-domain modeling, and applied AI.
 
